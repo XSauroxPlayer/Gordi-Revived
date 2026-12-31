@@ -1,0 +1,9 @@
+iso/
+extracted/
+decomp/
+game/
+dist/
+scratch/
+wrapper/build/
+__pycache__/
+*.log
